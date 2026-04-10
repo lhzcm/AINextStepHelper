@@ -1,0 +1,5 @@
+Source/.tools/
+Source/node_modules/
+Source/out/
+Source/.vscode-test/
+Source/*.vsix

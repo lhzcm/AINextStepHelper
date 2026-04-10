@@ -1,0 +1,9 @@
+.vscode/**
+.vscode-test/**
+src/**
+.tools/**
+node_modules/**
+.gitignore
+tsconfig.json
+eslint.config.js
+README.md
